@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "garmin-coach"
+version = "0.1.0"
+description = "Daily Garmin Connect workout extractor, SQLite archive, Gemini personal trainer insights, and email reporter."
+requires-python = ">=3.11"
+dependencies = [
+    "garminconnect>=0.3.22",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+garmin-coach = "garmin_coach.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

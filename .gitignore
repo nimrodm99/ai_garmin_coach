@@ -1,0 +1,11 @@
+.venv/
+.env
+.garmin_tokens/
+data/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
